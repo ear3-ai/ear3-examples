@@ -1,7 +1,7 @@
 import { Ear3 } from '@ear3/server'
 import { NextResponse } from 'next/server'
 
-const ear3 = new Ear3(process.env.EAR3_SECRET_KEY!)
+const ear3 = new Ear3(process.env.EAR3_CONFIG_CLI_KEY!)
 
 interface InterviewCompletedData {
   sessionId: string

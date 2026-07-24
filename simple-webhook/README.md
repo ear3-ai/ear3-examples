@@ -22,9 +22,9 @@ verifying signed `interview.completed` events with `@ear3/server`.
 npm install
 cp .env.example .env.local
 # fill in:
-#   NEXT_PUBLIC_EAR3_PUBLISHABLE_KEY
+#   NEXT_PUBLIC_EAR3_VOICE_INTERVIEWER_KEY
 #   NEXT_PUBLIC_EAR3_INTERVIEW_ID
-#   EAR3_SECRET_KEY        (server-only, sk_test_...)
+#   EAR3_CONFIG_CLI_KEY        (server-only, sk_test_...)
 #   EAR3_WEBHOOK_SECRET    (server-only, whsec_...)
 npm run dev
 # open http://localhost:3000

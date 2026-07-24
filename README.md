@@ -32,7 +32,7 @@ npx degit ear3-ai/ear3-examples/simple-iframe my-app
 cd my-app
 npm install
 cp .env.example .env.local
-# fill in NEXT_PUBLIC_EAR3_PUBLISHABLE_KEY + NEXT_PUBLIC_EAR3_INTERVIEW_ID
+# fill in NEXT_PUBLIC_EAR3_VOICE_INTERVIEWER_KEY + NEXT_PUBLIC_EAR3_INTERVIEW_ID
 npm run dev
 ```
 
