@@ -15,7 +15,7 @@ locally. The real, published packages are:
   (formerly `@ear3/voice-interviewer`)
 - `@ear3/server` — `Ear3` server client, webhook verification (used by
   `simple-webhook`)
-- `@ear3/voice-ui`, `@ear3/voice-config-cli` — turnkey UI widget, CLI
+- `@ear3/voice-interviewer-ui`, `@ear3/voice-config-cli` — turnkey UI widget, CLI
   (CLI formerly `@ear3/voice-config-cli`)
 
 All vendored `lib/ear3-react/` copies have been removed and replaced
