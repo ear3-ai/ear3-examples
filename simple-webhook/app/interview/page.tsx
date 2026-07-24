@@ -19,7 +19,7 @@ export default function InterviewPage() {
     >
       <Ear3InterviewIframe
         interviewId={process.env.NEXT_PUBLIC_EAR3_INTERVIEW_ID!}
-        publishableKey={process.env.NEXT_PUBLIC_EAR3_PUBLISHABLE_KEY!}
+        publishableKey={process.env.NEXT_PUBLIC_EAR3_VOICE_INTERVIEWER_KEY!}
         style={{ flex: 1, minHeight: 600 }}
         onComplete={(event) => {
           // Client-side navigation — but the real source of truth is the

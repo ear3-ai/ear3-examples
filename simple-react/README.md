@@ -1,12 +1,12 @@
 # simple-react
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fear3-ai%2Fear3-examples&project-name=ear3-simple-react&repository-name=ear3-simple-react&root-directory=simple-react&env=NEXT_PUBLIC_EAR3_PUBLISHABLE_KEY,NEXT_PUBLIC_EAR3_INTERVIEW_ID&envDescription=Grab%20both%20from%20app.ear3.ai%2Fsettings%2Fapi-keys)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fear3-ai%2Fear3-examples&project-name=ear3-simple-react&repository-name=ear3-simple-react&root-directory=simple-react&env=NEXT_PUBLIC_EAR3_VOICE_INTERVIEWER_KEY,NEXT_PUBLIC_EAR3_INTERVIEW_ID&envDescription=Grab%20both%20from%20app.ear3.ai%2Fsettings%2Fapi-keys)
 
 Ear3 voice interview embedded as a **native React component** — the
 RTVI client runs directly in your React tree, no iframe.
 
 **What this shows:** `VoiceClient` + `<VoiceProvider>` + `<VoiceAgent>`
-from `@ear3/voice` — a headless SDK core with composable React
+from `@ear3/voice-interviewer` — a headless SDK core with composable React
 components. Under the hood it uses `@pipecat-ai/client-js` +
 `@pipecat-ai/daily-transport` to talk to the same Pipecat Cloud worker
 that powers the iframe path — you just get full UI control and the mic
@@ -20,7 +20,7 @@ permission prompt in your own origin.
 ```bash
 npm install
 cp .env.example .env.local
-# fill in NEXT_PUBLIC_EAR3_PUBLISHABLE_KEY + NEXT_PUBLIC_EAR3_INTERVIEW_ID
+# fill in NEXT_PUBLIC_EAR3_VOICE_INTERVIEWER_KEY + NEXT_PUBLIC_EAR3_INTERVIEW_ID
 npm run dev
 # open http://localhost:3000
 ```

@@ -21,7 +21,7 @@ export default function LandingPage() {
         </code>{' '}
         from{' '}
         <code style={{ padding: '2px 5px', background: 'rgba(230,92,0,0.08)', color: '#E65C00', borderRadius: 4, fontSize: 13 }}>
-          @ear3/voice
+          @ear3/voice-interviewer
         </code>{' '}
         and mounts a composable{' '}
         <code style={{ padding: '2px 5px', background: 'rgba(230,92,0,0.08)', color: '#E65C00', borderRadius: 4, fontSize: 13 }}>

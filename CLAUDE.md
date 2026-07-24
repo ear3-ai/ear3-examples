@@ -11,10 +11,12 @@ locally. The real, published packages are:
 
 - `@ear3/embed` — `<Ear3InterviewIframe>`, iframe embed (used by
   `simple-iframe`, `simple-webhook`)
-- `@ear3/voice` — `<Ear3Interview>`, native RTVI component
+- `@ear3/voice-interviewer` — `<Ear3Interview>`, native RTVI component
+  (formerly `@ear3/voice-interviewer`)
 - `@ear3/server` — `Ear3` server client, webhook verification (used by
   `simple-webhook`)
-- `@ear3/voice-ui`, `@ear3/cli` — turnkey UI widget, CLI
+- `@ear3/voice-interviewer-ui`, `@ear3/voice-config-cli` — turnkey UI widget, CLI
+  (CLI formerly `@ear3/voice-config-cli`)
 
 All vendored `lib/ear3-react/` copies have been removed and replaced
 with real npm dependencies. If you add a new example, install the real
@@ -23,7 +25,7 @@ package directly — don't vendor.
 **Verify current published versions:**
 
 ```bash
-npm view @ear3/embed version && npm view @ear3/voice version && npm view @ear3/server version
+npm view @ear3/embed version && npm view @ear3/voice-interviewer version && npm view @ear3/server version
 ```
 
 ## Other rules for this repo

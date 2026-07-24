@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo } from 'react'
 import { useRouter } from 'next/navigation'
-import { VoiceClient, VoiceProvider, VoiceAgent } from '@ear3/voice'
+import { VoiceClient, VoiceProvider, VoiceAgent } from '@ear3/voice-interviewer'
 
 export default function InterviewPage() {
   const router = useRouter()
@@ -11,7 +11,7 @@ export default function InterviewPage() {
     () =>
       new VoiceClient({
         interviewId: process.env.NEXT_PUBLIC_EAR3_INTERVIEW_ID!,
-        publishableKey: process.env.NEXT_PUBLIC_EAR3_PUBLISHABLE_KEY!,
+        publishableKey: process.env.NEXT_PUBLIC_EAR3_VOICE_INTERVIEWER_KEY!,
       }),
     [],
   )
