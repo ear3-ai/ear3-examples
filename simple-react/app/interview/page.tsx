@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo } from 'react'
 import { useRouter } from 'next/navigation'
-import { VoiceClient, VoiceProvider, VoiceAgent } from '@ear3/voice-interviewer'
+import { VoiceClient, VoiceProvider, VoiceAgent } from '@ear3/voice-interviewer/headless'
 
 export default function InterviewPage() {
   const router = useRouter()

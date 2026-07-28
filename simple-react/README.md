@@ -6,7 +6,7 @@ Ear3 voice interview embedded as a **native React component** — the
 RTVI client runs directly in your React tree, no iframe.
 
 **What this shows:** `VoiceClient` + `<VoiceProvider>` + `<VoiceAgent>`
-from `@ear3/voice-interviewer` — a headless SDK core with composable React
+from `@ear3/voice-interviewer/headless` — a headless SDK core with composable React
 components. Under the hood it uses `@pipecat-ai/client-js` +
 `@pipecat-ai/daily-transport` to talk to the same Pipecat Cloud worker
 that powers the iframe path — you just get full UI control and the mic

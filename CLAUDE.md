@@ -11,12 +11,16 @@ locally. The real, published packages are:
 
 - `@ear3/embed` — `<Ear3InterviewIframe>`, iframe embed (used by
   `simple-iframe`, `simple-webhook`)
-- `@ear3/voice-interviewer` — `<Ear3Interview>`, native RTVI component
-  (formerly `@ear3/voice-interviewer`)
+- `@ear3/voice-interviewer` (formerly `@ear3/voice`) — one package, two
+  entry points: the package root is the branded turnkey widget
+  (`<Ear3VoiceInterview>`); `@ear3/voice-interviewer/headless` is the
+  headless SDK (`VoiceClient`, `<Ear3Interview renderControls>`, hooks,
+  plugins). `@ear3/voice-ui` / `@ear3/voice-interviewer-ui` no longer
+  exist as separate packages — they were merged into this one.
 - `@ear3/server` — `Ear3` server client, webhook verification (used by
   `simple-webhook`)
-- `@ear3/voice-interviewer-ui`, `@ear3/voice-config-cli` — turnkey UI widget, CLI
-  (CLI formerly `@ear3/voice-config-cli`)
+- `@ear3/voice-config-cli` (formerly `@ear3/cli`) — CLI, create/deploy
+  interviews + fetch keys
 
 All vendored `lib/ear3-react/` copies have been removed and replaced
 with real npm dependencies. If you add a new example, install the real
