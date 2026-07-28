@@ -12,7 +12,7 @@
   "dependencies": {
     "@ear3/voice-interviewer": "^0.2.0",
     "next": "^14.2.0",
-    "react": "^18.3.0",
+    "react": "^19.2.8",
     "react-dom": "^18.3.0"
   },
   "devDependencies": {
