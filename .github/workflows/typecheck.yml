@@ -17,6 +17,7 @@ jobs:
           - simple-iframe
           - simple-react
           - simple-webhook
+          - test-mcp-skills
     steps:
       - uses: actions/checkout@v4
 
