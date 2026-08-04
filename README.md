@@ -20,6 +20,7 @@ each**; templates get you to production.
 | [`simple-react`](./simple-react)        | Minimal `<Ear3Interview>` native RTVI component — no iframe, full UI control | Next.js 14        |
 | [`simple-webhook`](./simple-webhook)    | Full flow — iframe embed + signed webhook handler with `@ear3/server`          | Next.js 14        |
 | [`test-mcp-skills`](./test-mcp-skills)  | Sandbox to test the `@ear3/mcp` server + Claude Code plugin skills; smoke test | MCP / Claude Code |
+| [`from-scratch`](./from-scratch)        | Empty app → live voice interview built entirely via the Ear3 Claude Code plugin (skills + MCP) | Vite + Claude Code |
 
 More examples on the roadmap: vanilla JS iframe (no React), Rehearse CLI
 for text-mode interview validation, Vue/Svelte adaptations. See

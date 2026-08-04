@@ -18,6 +18,7 @@ jobs:
           - simple-react
           - simple-webhook
           - test-mcp-skills
+          - from-scratch
     steps:
       - uses: actions/checkout@v4
 

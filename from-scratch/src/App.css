@@ -1,0 +1,16 @@
+.canvas {
+  max-width: 32rem;
+  padding: 2rem;
+  text-align: center;
+  line-height: 1.5;
+}
+
+.canvas h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+}
+
+.canvas p {
+  margin: 0;
+  opacity: 0.7;
+}
