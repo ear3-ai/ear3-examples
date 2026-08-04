@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ear3": {
+      "command": "npx",
+      "args": ["-y", "@ear3/mcp"]
+    }
+  }
+}

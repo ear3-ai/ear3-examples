@@ -1,0 +1,23 @@
+{
+  "name": "ear3-example-test-mcp-skills",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sandbox for testing the Ear3 MCP server (@ear3/mcp) and the Claude Code plugin skills — project-scoped .mcp.json + a smoke test that connects and lists the tools",
+  "type": "module",
+  "scripts": {
+    "smoke": "tsx scripts/smoke.ts",
+    "inspect": "npx -y @modelcontextprotocol/inspector npx -y @ear3/mcp",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
